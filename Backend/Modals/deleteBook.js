@@ -1,4 +1,6 @@
-import db from "../Config/db";
+import db from "../Config/db.js";
+
+
 export const deleteBook = () =>{
     return new Promise((resolve,reject)=>{
     const {id} = req.params;

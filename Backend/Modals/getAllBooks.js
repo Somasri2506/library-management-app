@@ -1,4 +1,4 @@
-import db from "../Config/db";
+import db from "../Config/db.js";
 
 export const getAllBooks = () => {
     return new Promise((resolve,reject)=> {
